@@ -1,4 +1,4 @@
-#Pocket=notes 
+#Pocket=notes#
 
 General notebook program with add, edit, and delete functions as well as
 searching for keywords to find notes fast. Also voice capable inputs in
